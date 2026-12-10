@@ -156,6 +156,7 @@
   },
 
   i18n: {
+    restructureDir: false,
     defaultLocale: 'cn',
     langDir: './assets/lang/',
     locales: [
